@@ -4,7 +4,7 @@ This is a macOS DriverKit driver implementation including a user interface App.
 
 ## Get Started
 
-- [The app in depth](https://github.com/britus/VSPDriver/blob/master/README_usage_en.md)
+- [Virtual Serial Port Home Page](https://vsp.eofsl.com)
 
 ## Beta / Release Archive
 
