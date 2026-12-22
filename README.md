@@ -1,6 +1,6 @@
-# VSPDriver - Virtual Serial Port Driver
+# VSPDriver - Virtual Serial Port for macOS
 
-This is a macOS DriverKit driver extension (macOS DEXT). The driver extension is fully functional and creates BSD-style devices, such as /dev/cu.vsp1, /dev/tty.vsp1, and so on. It is embedded within a user-interface application that provides numerous options for controlling the VSPs.
+This is a macOS DriverKit driver extension (macOS DEXT). The driver extension is fully functional and creates BSD-style devices, such as /dev/cu.vsp1, /dev/tty.vsp1, and so on. It is embedded within a user-interface application 'Virtual Serial Port Controller' that provides numerous options for controlling the VSPs.
 
 ## Get Started
 
